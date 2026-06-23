@@ -9,6 +9,6 @@ public class square {
 
         int square = n * n;
 
-        System.out.println("Square = " + square);
+        System.out.println("Square of a number= " + square);
     }
 }
